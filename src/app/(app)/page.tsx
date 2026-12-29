@@ -63,12 +63,12 @@ export default async function HomePage() {
 
       <section className="space-y-3">
         <h2 className="px-1 font-display text-3xl tracking-tight text-[var(--ink)]">
-          Calendrier
+          Historique
         </h2>
         <DayList days={recentDays} showGaps={false} />
         {recentDays.length > 0 ? (
           <Link
-            href="/calendrier"
+            href="/analyse"
             prefetch={false}
             className="surface-card flex h-12 w-full items-center justify-center rounded-full text-sm font-medium text-[var(--rose-deep)] transition-colors hover:bg-[var(--blush)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--rose-dust)]/40"
           >

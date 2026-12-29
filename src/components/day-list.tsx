@@ -13,7 +13,7 @@ export function DayList({
 }: {
   days: DaySummary[];
   showEdit?: boolean;
-  /** Écarts entre tirages — utiles en calendrier, trop denses sur l’accueil. */
+  /** Écarts entre tirages — utiles dans l’historique, trop denses sur l’accueil. */
   showGaps?: boolean;
   emptyMessage?: string;
 }) {
