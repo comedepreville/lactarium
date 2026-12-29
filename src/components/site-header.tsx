@@ -2,12 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookHeart, CalendarDays, Home, UserRound } from "lucide-react";
+import { BookHeart, ChartColumn, Home, UserRound } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const links = [
   { href: "/", label: "Accueil", icon: Home },
-  { href: "/calendrier", label: "Calendrier", icon: CalendarDays },
+  { href: "/analyse", label: "Analyse", icon: ChartColumn },
   { href: "/journal", label: "Journal", icon: BookHeart },
 ];
 

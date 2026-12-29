@@ -11,7 +11,7 @@ Prod : [https://lactae.app](https://lactae.app)
 - **Profil** : nom, date de début de tirage, objectif ml/24 h, mot de passe, notifications, export CSV, suppression de compte
 - **Accueil** : dashboard du jour (volume 24 h, tirages restants, délai avant prochain tirage) + 3 derniers jours
 - **Ajouter / modifier** un tirage (heure Paris par pas de 10 min, quantité par pas de 10 ml)
-- **Calendrier** : historique complet avec édition
+- **Analyse** : histogrammes par jour, lien entre attente et volume, historique complet avec édition
 - **Journal de vie** : fil d’événements groupés par jour
 - **Backend** : Supabase (Auth + Postgres + RLS)
 - **PWA** : installable ; le service worker ne met en cache que les assets statiques (jamais HTML/RSC avec données utilisateur)
